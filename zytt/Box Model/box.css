@@ -1,0 +1,9 @@
+#main-heading{
+  border: 12px solid red ;
+  border-bottom: 15px solid green;
+}
+p{
+  column-count: 3;
+  column-rule-color: red;
+  columns: 4px solid red;
+}

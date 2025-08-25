@@ -1,0 +1,17 @@
+h1{
+  /* color: blue; */
+
+}
+h1{
+  color: rgba(0, 0, 255, 0.3); /* alpha value limit 0-1 */
+}
+
+body{
+  width: 100%;
+  height: 100vh;
+  background-color: red;
+  background-image: url("./image-cropped-8x10.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}

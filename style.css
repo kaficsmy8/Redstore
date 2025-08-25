@@ -1,0 +1,22 @@
+.container {
+      display: flex;
+      border: 2px solid black;
+      height: 200px;
+    }
+
+    .fixed {
+      flex: 0 0 200px; /* width হবে fixed 200px */
+      background: tomato;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .flexible {
+      flex: 1; /* বাকি space পুরো নেবে */
+      background: lightgreen;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }

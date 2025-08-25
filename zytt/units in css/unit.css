@@ -1,0 +1,23 @@
+body{
+  background-color: beige;
+}
+
+h1{
+  font-size: 54px; 
+}
+p{
+  font-size: 36px;
+}
+li{
+  font-size: 44px;
+}
+
+/* percent */
+/* 1px = 6.25%, where 1px = 100% */
+
+/* em */
+/* 1em = 16px */
+
+/* rem */
+/* html{ 10px } */  /* or */ /* html{ 62.5% } */  /* because 10px = 62.5% */
+
